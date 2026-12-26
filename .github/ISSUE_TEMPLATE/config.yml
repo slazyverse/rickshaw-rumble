@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Play the game
+    url: https://slazyverse.github.io/rickshaw-rumble/
+    about: Reload the page first. Your bug may already be fixed.

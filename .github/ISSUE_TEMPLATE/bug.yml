@@ -1,0 +1,15 @@
+name: Something is broken
+description: The game froze, looked wrong or did something unfair
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: What did you see, and what did you expect? }
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes: { label: Which race or mode?, placeholder: "Story race 3, Play with friends…" }
+  - type: input
+    id: device
+    attributes: { label: Your device and browser, placeholder: "Android phone, Chrome" }
+    validations: { required: true }

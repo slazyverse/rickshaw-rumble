@@ -1,0 +1,8 @@
+name: An idea
+description: A new road, passenger, joke or feature
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: What should the game have?, description: And why would it be fun? }
+    validations: { required: true }
