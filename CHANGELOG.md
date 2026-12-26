@@ -4,6 +4,7 @@
 ### Added
 - Players type their own names before an online race
 - A new first page with a real street photo and six equal buttons
+- A video that shows every feature
 - A picture card when the game's link is shared in a chat
 - Full licence texts of the free libraries, inside the game
 

@@ -9,6 +9,7 @@
 A 3D racing game that opens in a browser tab. No download, no account.
 
 [![Play now](https://img.shields.io/badge/▶_Play_now-in_your_browser-f2b62c?style=for-the-badge&labelColor=0f3d2a)](https://slazyverse.github.io/rickshaw-rumble/)
+[![Watch the video](https://img.shields.io/badge/Watch_every_feature-87_seconds-c8281e?style=for-the-badge&labelColor=1a1510)](https://slazyverse.github.io/rickshaw-rumble/trailer.mp4)
 
 ![three.js r187](https://img.shields.io/badge/three.js-r187-000?logo=threedotjs)
 ![WebGL 2](https://img.shields.io/badge/WebGL-2-990000?logo=webgl)
